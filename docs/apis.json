@@ -1,0 +1,4542 @@
+[
+  {
+    "url": "/alpha-risk/identify/process/execute-process-node",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/alpha-risk/identify/process/process-record-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/alpha-risk/identify/process/process-record-init",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/biz/sensors-common/biz/data/report-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-bot/app/session/appealCard/refresh",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-checkout",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-checkout/settle-pay-sign/apply-sign",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-checkout/settle-pay-sign/query-sign",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-checkout/settle-pay-sign/user-sign-query",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-checkout/settle-pay/fail-retry-batch-pre-handle",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-checkout/settle-pay/pay-batch-pre-handle",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-checkout/settle-pay/pay-batch-pre-query",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-checkout/settle-pay/pay-payee-pre-handle",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-checkout/settle-pay/pay-prepare-order",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-checkout/settle-pay/pay-query-order",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-contract/api/esign/identity/",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-contract/api/esign/identity/mini/face-auth/result",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-extra/",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-extra/common/parse/batch-parse-sensitive-word",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-extra/common/parse/gen-position-static-image",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-extra/common/parse/parse-city-code",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-extra/common/parse/parse-sensitive-word",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-extra/common/parse/route-planning",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-extra/event/report-event",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-extra/file/oss/get-oss-public-auth",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-extra/file/oss/private-file-url",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-extra/mini-program/gen-code",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-extra/mini-program/jump-wx-mini",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-extra/ocr/enter-certification-ocr-upload",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "commonPackage/app-service.js",
+      "commonPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-extra/ticket/app-jump-wx-mini-common",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-extra/ticket/gen-ticket",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-extra/ticket/parse-ticket",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/contact/contact-pre-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/contact/execute-contact",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/contact/query-recruit-contact",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/identify/verify/apply-process",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/identify/verify/query-result",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/attendance/operate/switch-shift",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/attendance/operate/switch-shift-pre-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/attendance/operate/work-sign",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/attendance/operate/work-sign-pre-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/attendance/query/switch-shift-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/attendance/query/work-sign-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/attendance/query/work-sign-page-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/attendance/query/work-sign-record",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/attendance/query/work-sign-settle-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/labor-flow-period/operate/period-renewal",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/labor-flow-period/query/period-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/labor-flow-period/query/period-negotiation-record",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/labor-flow-period/query/period-renewal",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/labor-flow/operate/depart-arrive",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/labor-flow/operate/operate-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/labor-flow/operate/report-labor-flow",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/labor-flow/query/labor-flow-detail-page",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/labor-flow/query/labor-flow-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/labor-flow/query/labor-flow-order-detail",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/labor-flow/query/labor-flow-report-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/labor-flow/query/order-base-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/settle/settle-detail",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/settle/settle-detail-v2",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-guarantee/seeker/settle/settle-record",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/auth/operate/pass-or-reject-auth",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/auth/operate/submit-auth-complaint",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/auth/query/get-auth-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/job/feedback/submit-feedback",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "robDailyPackage/app-service.js",
+      "robDailyPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/job/operate/close",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/job/operate/complement-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/job/operate/delete",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/job/operate/modify-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/job/operate/modify-info-pre-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/job/operate/refresh",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/job/operate/refresh-pre-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/job/operate/release-again",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/job/operate/release-again-pre-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/job/operate/release-submit",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/job/operate/release-submit-pre-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/job/operate/release-verify",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/job/parse/parse-job-content",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/job/query/get-contacts-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/job/query/get-recruiter-contacts-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/job/query/management-detail",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/job/query/management-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/job/query/management-modify-detail",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/job/query/subscribe-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "robDailyPackage/app-service.js",
+      "robDailyPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-job/job/report/view",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/alipay/auth",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/alipay/auth-query",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/app/third/get-jump-auth",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/common/check-account-consistency",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/common/login-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/enter/open-enter",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/enter/unbind-enter",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/login/alipay-login",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/login/get-zhi-ma-sign",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/login/logoff-pre-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "realNamePackage/app-service.js",
+      "realNamePackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/login/pre-share-bind",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/login/real-name-change-mobile",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "realNamePackage/app-service.js",
+      "realNamePackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/login/send-login-sms",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/login/verify-sms-code-login",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/login/wx-auth-and-verify-mobile",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/login/wx-auth-mobile",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/login/wx-login",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/login/zhi-ma-auth-login",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/mini-program/decrypt-data",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/third/alipay-auth-login",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/third/alipay-real-name-auth",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/third/alipay-real-name-auth-switch-login",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/third/alipay-zp-auth-login",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/third/alipay-zp-query",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/third/bind-alipay",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "walletPackage/app-service.js",
+      "walletPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/third/jump-auth-switch-login",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/third/send-login-sms",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/third/verify-sms-code-login",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-login/third/zhi-ma-auth",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/activity/check-attend-activity",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/activity/complete-activity",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/activity/complete-new-user-activity",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/app/coupon-v2/receive-distribute-pre-coupon",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "redPackage/app-service.js",
+      "redPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/common/pay/balance-pay",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/common/pay/cancel-pay",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/common/pay/pay-batch-pre-handle",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/common/pay/pay-prepare-order",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/common/pay/pay-prepare-order-recharge",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/common/pay/pay-query-order",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/common/pay/pay-query-order-biz",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/coupon/query-distribute-task-receive-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/coupon/query-distribute-task-share-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/coupon/receive-distribute-task-coupon",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/coupon/user-coupon-available-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/coupon/user-coupon-page",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/member/user-member",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/recharge/account-pay",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/recharge/prepare-order",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/recharge/product-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/recharge/query-order",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/score/user-score",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/trade/activity-praise/query-detail",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/trade/activity-praise/upload",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/trade/activity/award/assist-receive-index",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/trade/activity/award/share-receive",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/trade/activity/award/share-receive-index",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/trade/activity/award/user-coupon-page",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/trade/activity/common/data-report",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/trade/activity/get-activity-share-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/trade/activity/get-invite-activity-statistics",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/trade/activity/operate/init-activity",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/trade/activity/operate/invite-seeker-landing-page-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/trade/activity/page-invite-activity-progress",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/trade/activity/query/get-activity-attend-popup",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/trade/activity/query/query-activity",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/trade/activity/query/query-activity-url",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-market/user/star/query/get-star-popup",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-message/alipay/mini/message/query-template-subscribe-strategy",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-message/im/account/query-login-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-message/im/message/bind-conversation-attr",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-message/im/message/get-im-message-stats",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-message/im/question/config/add-im-question",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-message/im/question/config/edit-im-question",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-message/im/question/config/get-im-question",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/contact/v2/contact-pre-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/contact/v2/execute-contact",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/contact/v2/get-order-im-contact-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/contact/v2/query-recruit-contact",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/evaluate/query/user-evaluated-list-v2",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/identify/verify/apply-process",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/identify/verify/query-result",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/invite/config/get-recruit-invite-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order-v2/operate-v2/auto-arrive",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order-v2/operate-v2/confirm-double-confirm-attend",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order-v2/operate-v2/order-contact-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order-v2/query-v2/query-order-calendar-remind",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order-v2/query-v2/seeker-order-calendar",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/config/get-order-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/config/get-order-detail-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/doubt-feedback/operate/submit",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/feedback/operate/submit",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/feedback/operate/submit-common-reason",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/operate/begin-work",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/operate/cancel-enroll",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/operate/cancel-receive-order",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/operate/check-begin-work-code",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/operate/confirm-receive-order",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/operate/enroll",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/operate/enroll-light-pre-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/operate/enroll-pre-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/operate/evaluate-order",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/operate/finish-work",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/operate/invite-confirm-order-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/operate/no-disturbing-enroll",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/operate/operate-order-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/operate/resign-work",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/operate/salary-remind",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/operate/submit-wait-push-remind",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/operate/work-sign",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/operate/work-sign-pre-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/query/flyout-order-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/query/get-finish-work-settle-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/query/order-operate-notice-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/query/order-operate-record",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/query/query-order-user-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/query/seeker-order-detail",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/order/query/seeker-order-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter-v2/order-v2/operate-v2/batch-settle-data-handle",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter-v2/order-v2/operate-v2/delete-batch-settle-data",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter-v2/order-v2/operate-v2/ignore-arrived-not-begin-work-order",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter-v2/order-v2/operate-v2/operate-order-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter-v2/order-v2/operate-v2/settle-amount-batch-pre-handle",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter-v2/order-v2/operate-v2/settle-salary-batch-pre-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter-v2/order-v2/operate-v2/terminate-settle-salary-batch-pre-handle",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter-v2/order-v2/query-v2/batch-wait-settle-order-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter-v2/order-v2/query-v2/query-arrived-not-begin-work-page",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter-v2/order-v2/query-v2/query-supplement-settle-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter-v2/order/settle/apply-sign",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter-v2/order/settle/query-sign",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter-v2/order/settle/user-sign-query",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter/order/operate/advance-terminate",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter/order/operate/fire-employee",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter/order/operate/no-yet-settle",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter/order/operate/settle-pay-prepare-order",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter/order/operate/settle-pay-query-order",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter/order/operate/settle-salary-balance-pay",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter/order/operate/settle-salary-batch-pre-handle",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter/order/operate/settle-salary-batch-pre-query",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter/order/operate/settle-salary-batch-pre-query-v2",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter/order/operate/settle-salary-pre-handle",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter/order/operate/substitute-begin-work",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter/order/operate/substitute-finish-work",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter/order/operate/terminate",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter/order/operate/terminate-pre-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter/order/operate/terminate-settle-salary-pre-handle",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter/order/query/can-no-yet-settle-order",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter/order/query/get-order-settle-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter/order/query/no-yet-settle-order-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter/order/query/order-wait-settle",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter/order/query/query-substitute-begin-work-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter/order/query/recruiter-order-detail",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter/order/query/wait-settle-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/recruiter/order/query/wait-settle-order-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/seeker/salary/query/salary-exploit-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/shift-schedule/query/query-recruit-manage-statistics",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/talent-pool/operate/recruiter-add",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/talent-pool/operate/recruiter-remove",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/talent-pool/operate/seeker-scan-add",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/talent-pool/operate/seeker-scan-add-pre-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/talent-pool/query/recruiter-talent-pool-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/talent-pool/query/seeker-view-mini-code-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/trade/recruit/invite/operate/cancel-invite",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/trade/recruit/invite/operate/confirm-invite",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/trade/recruit/invite/operate/confirm-invite-pre-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/trade/recruit/invite/operate/invite-seeker",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/trade/recruit/invite/operate/invite-seeker-pre-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/trade/recruit/invite/operate/reject-invite",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/trade/recruit/invite/query/invite-seeker-page",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/trade/recruit/invite/query/query-seeker-invite-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/trade/recruit/query/employee-salary-detail",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/trade/recruit/query/recruit-fee",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/trade/recruit/query/recruit-order-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/work-sign/query/recruit-work-sign-example",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/work-sign/query/recruiter-work-sign-record",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-order/work-sign/query/seeker-work-sign-detail",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recommend",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recommend/guarantee-recruit/query/guarantee-recruit-page",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recommend/guarantee-recruit/query/guarantee-recruit-search-page",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recommend/recruit/query/all-recruit-page",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recommend/recruit/query/full-time-trial-recruit-page",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "robDailyPackage/app-service.js",
+      "robDailyPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recommend/recruit/query/full-time-trial-recruit-search-page",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "robDailyPackage/app-service.js",
+      "robDailyPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recommend/recruit/query/job-type-special-recruit-page",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recommend/recruit/query/landing-page-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recommend/recruit/query/landing-page-recruit-page",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recommend/recruit/query/merged-subscribe-recruit-page",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recommend/recruit/query/recruit-classify-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recommend/recruit/query/recruit-page",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recommend/recruit/query/recruit-search-page",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recommend/recruit/query/simplified-recruit-page",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recommend/recruit/query/subscribe-recruit-page",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recommend/recruit/recommend/single-recruit-recommend",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recommend/recruit/remind/query-subscribe-aggregation",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recommend/recruit/remind/query-subscribe-remind",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recommend/turn-over-recruit/query/recruit-page",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit-demand-num/operate/calc-edit-demand-num-fee",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit-demand-num/operate/edit-demand-num",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit-demand-num/operate/edit-demand-num-pre-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit-demand-num/query/query-edit-demand-num-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit-intervention/operate-intervention-record",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit-intervention/query-intervention-record-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit-job-type/query/job-type-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit-job-type/query/search-job-type-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit-v2/operate-v2/trigger-recruit-anchoring-price",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit-v2/query-v2/query-finish-release-recruit-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit-v2/query-v2/query-recent-recruit-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit-v2/query-v2/query-recent-recruit-show-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit-v2/query-v2/query-recruit-calendar-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit-v2/query-v2/query-recruit-operate-record",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit-v2/query-v2/query-recruiter-page-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/address/edit-recruit-address",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/address/recruit-address-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/calc/calc-insurance-fee-V2",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/calc/calc-release-recruit-fee",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/calc/match-recruit-job",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/calc/query-recruit-insurance-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/config/job-type-skills",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/config/recruit-insurance-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/config/recruit-job-type-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/config/reference-wage",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/config/release-recruit-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/config/release-recruit-ext-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/config/release-recruit-score-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/config/retention-popup-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/contact/query/user-contact-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/operate/complete-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/operate/edit-recruit",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/operate/edit-recruit-auto-renewal-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/operate/edit-recruit-category-job-type",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/operate/edit-recruit-code-switch",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/operate/edit-recruit-rest-date",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/operate/edit-recruit-rest-date-pre-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/operate/edit-recruit-status",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/operate/edit-recruit-v2",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/operate/edit-work-wage",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/operate/off-shelf-recruit",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/operate/operate-recruit-confirm-popup",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/operate/operate-recruit-verify",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/operate/recruit-browse-report",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/operate/recruit-risk-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/operate/release-recruit",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/operate/release-recruit-field-verify",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/operate/release-recruit-pre-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/operate/release-recruit-verify",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/query/audit-recruit-change-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/query/query-recruit-require-edit-record-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/query/query-recruiter-index-recruit-data",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/query/query-wait-settle-recruit-no",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/query/re-recruit-manage-detail",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/query/recruit-manage-base-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/query/recruit-manage-page",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/template/add",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/template/delete",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/template/edit",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/template/page",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/user/query-recruit-code",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/recruit/user/refresh-recruit-code",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/user/recruit/setting/query-user-recruit-setting",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-recruit/user/recruit/setting/set-user-recruit-setting",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js",
+      "commonPackage/app-service.js",
+      "commonPackage/appservice.app.js",
+      "walletPackage/app-service.js",
+      "walletPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/add-group/query/get-add-group-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/app/download/download",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/app/user/private/traffic/get-upload-screenshot",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "redPackage/app-service.js",
+      "redPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/app/user/private/traffic/upload-screenshot",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "redPackage/app-service.js",
+      "redPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/app/user/private/traffic/upload-screenshot-record-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "redPackage/app-service.js",
+      "redPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/common/star-up-report",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/common/start-up-home-user-merge",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/common/start-up-merge",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/config/get-banner-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/config/get-common-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/config/get-common-properties-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/config/get-customer-service-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/config/get-index-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/config/get-share-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/config/get-wx-official-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/config/start-up-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/contact/get-seeker-contacts-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/contact/job-record-list-v2",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/enter/account",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/enter/apply-recharge",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/enter/apply-recharge-v2",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/enter/query-recharge",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/enter/query-user-enter-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/enter/recharge-page",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/evaluate/query/query-evaluate-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/evaluate/query/query-page-display-stage",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/identify-v2/verify/apply-process",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/identify-v2/verify/query-result",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/im-query/batch-query-im-recruit",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/im-query/im-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/im-query/query-recruit-order-im",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/job-type-special/click-report",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/job-type-special/info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/job/operate/job-enroll",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "robDailyPackage/app-service.js",
+      "robDailyPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/job/query/seeker-detail",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/job/query/user-job-statistic",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/order/query-v2/query-detail-in-app-notice",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/order/query-v2/query-order-credit-score-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/order/query/seeker-order-statistics",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/promote/bind-invite-code",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/promote/get-promote-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/question-query/query-mock-order-retain-popup-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/recruit-alipay/job-detail",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/recruit-alipay/job-enroll",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/resume/operate/v2/modify-resume-mobile",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "commonPackage/app-service.js",
+      "commonPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/seeker/operate/submit-evaluate",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/sms/send-sms",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "commonPackage/app-service.js",
+      "commonPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/sms/verify-sms-code",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/station/notice/page",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/station/notice/read",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/station/notice/unread-all-notice",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/subscribe/get-subscribe-option-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/subscribe/is-official-subscribe",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/subscribe/query-subscribe",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/subscribe/query-subscribe-list-statistics",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/subscribe/submit-subscribe-recruitment",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/trade/activity/query/query-user-red-envelope-activity",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/trade/common/get-common-popup",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/trade/common/illegality-publicity-report",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/trade/config/get-index-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/trade/config/get-question-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/trade/config/trade-common-verify",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/trade/recruit/config/get-nearby-data",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/trade/recruit/operate/report",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/trade/recruit/query/query-index-recruit-stream",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/trade/recruit/query/seeker-full-time-trial-recruit-detail",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "robDailyPackage/app-service.js",
+      "robDailyPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/trade/recruit/query/seeker-recruit-detail",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/trade/user-attention/operate/submit-attention",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/trade/user-attention/operate/submit-attention-pre-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/trade/user-attention/query/list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user-v2/check-user-address",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user-v2/get-recruit-recruiter-data",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user-v2/query-user-service",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/add-user-address",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/calc-user-nearby-address",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/delete-user-address",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/get-user-abtest-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/get-user-address",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/get-user-common-data",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/index/query-user-abnormal-remind",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/index/query-user-progressing-remind-order",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/index/seeker-index-data",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/modify-user-address-default",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/private/traffic/add-group-query",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/private/traffic/get-upload-screenshot",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/private/traffic/upload-screenshot",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/scene-wallet/action",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/scene-wallet/generate-open-scene-wallet",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/scene-wallet/query-channel-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/scene-wallet/query-open-flow",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/scene-wallet/trigger-init",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/talent-pool/query/seeker-talent-pool-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/trade-draw/draw-apply",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "walletPackage/app-service.js",
+      "walletPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/trade-draw/draw-apply-pre-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "walletPackage/app-service.js",
+      "walletPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/trade-draw/draw-apply-v2",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "walletPackage/app-service.js",
+      "walletPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/trade-draw/draw-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "walletPackage/app-service.js",
+      "walletPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/trade-draw/draw-confirm-query",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "walletPackage/app-service.js",
+      "walletPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/trade-draw/draw-confirm-query-v2",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "walletPackage/app-service.js",
+      "walletPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/trade-draw/draw-index",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "walletPackage/app-service.js",
+      "walletPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/trade-draw/draw-paying-query",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "walletPackage/app-service.js",
+      "walletPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/trade-draw/jump-draw-index-pre-check",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "walletPackage/app-service.js",
+      "walletPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/trade-draw/query-draw-channel",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "walletPackage/app-service.js",
+      "walletPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/trade-ensure/account",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/trade-ensure/account-detail",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/trade-ensure/account-refund",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/trade-ensure/recharge-query",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/trade/illegality-publicity-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/trade/query-submitted-question",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/trade/query-user-complaint-order-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/trade/query-user-credit-score-appeal-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/trade/query-user-trade-data",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/trade/submit-question",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/user/user-data-report",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-seeker-api/watchword/trigger",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/edit/app-avatar",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/edit/mobile",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/edit/nick-name",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/edit/send-mobile-edit-sms",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/identify/verify/face-verify-route",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/query/self-user-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/query/user-mobile",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/real-name/apply",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "realNamePackage/app-service.js",
+      "realNamePackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/real-name/check/real-name",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "realNamePackage/app-service.js",
+      "realNamePackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/real-name/finish",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/real-name/info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "realNamePackage/app-service.js",
+      "realNamePackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/real-name/real-name-config",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/user/account/apply-draw",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "walletPackage/app-service.js",
+      "walletPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/user/account/bind-bank-card",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "walletPackage/app-service.js",
+      "walletPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/user/account/draw-cancel-pay",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "walletPackage/app-service.js",
+      "walletPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/user/account/draw-confirm-pay",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "walletPackage/app-service.js",
+      "walletPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/user/account/draw-pay-prepare-order",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "walletPackage/app-service.js",
+      "walletPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/user/account/my-account-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/user/account/pre-apply-draw",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "walletPackage/app-service.js",
+      "walletPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/user/account/query-bind-pay-account-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "walletPackage/app-service.js",
+      "walletPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/user/account/query-draw-result",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "walletPackage/app-service.js",
+      "walletPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/user/account/query-user-account-balance",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/user/account/query-user-account-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/user/account/test",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/user/account/un-bind-pay-account",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "walletPackage/app-service.js",
+      "walletPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/user/blacklist/edit-blacklist",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/user/contact/add-user-contact",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/user/contact/delete-user-contact",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/user/contact/edit-user-contact",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/user/enter/certification/query-certification-account-limit-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "commonPackage/app-service.js",
+      "commonPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/user/enter/certification/query-certification-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "commonPackage/app-service.js",
+      "commonPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/user/enter/certification/query-certification-page-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "commonPackage/app-service.js",
+      "commonPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/user/enter/certification/submit-certification-info",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "commonPackage/app-service.js",
+      "commonPackage/appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/user/trade/query-user-credit-score-detail-list",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/gateway/kuaima-user/wx-session-key/cache",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/wechat-center/wechat/msgTemplate/batchAuthorize",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/wechat-center/wechat/msgTemplate/listV2",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  },
+  {
+    "url": "/wechat-center/wxa/charge-sp/call-error/report",
+    "method": "POST",
+    "names": [],
+    "files": [
+      "app-service.js",
+      "appservice.app.js"
+    ]
+  }
+]

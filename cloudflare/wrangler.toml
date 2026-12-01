@@ -1,0 +1,10 @@
+name = "kuaima-monitor"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[triggers]
+crons = ["* * * * *"]
+
+[[kv_namespaces]]
+binding = "MONITOR_KV"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"

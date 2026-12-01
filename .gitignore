@@ -1,0 +1,35 @@
+# 敏感配置与个人令牌
+monitor.config.json
+docs/token.txt
+.dev.vars
+.env
+.env.*
+
+# 抓包原始流量与调试日志（含个人 token / 手机号 / 位置等）
+docs/capture.flow
+docs/capture.jsonl
+docs/wechat_capture.jsonl
+docs/mitm.log
+docs/reverse_proxy.log
+docs/_region_*.txt
+
+# 运行时数据与缓存
+data/
+tools/__pycache__/
+tools/hosts.bak
+
+# 本地抓包证书与私钥
+tools/tls/*.key
+tools/tls/*.crt
+tools/tls/*.csr
+
+# 小程序解包原文件（体积大）
+unpacked/
+
+# 本地工具与依赖
+.claude/
+node_modules/
+cloudflare/node_modules/
+cloudflare/.wrangler/
+.DS_Store
+Thumbs.db

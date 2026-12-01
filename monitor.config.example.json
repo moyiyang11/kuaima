@@ -1,0 +1,32 @@
+{
+  "tokenFile": "docs/token.txt",
+  "seenFile": "data/seen.json",
+  "availableFile": "data/available.json",
+  "newLogFile": "data/new_jobs.jsonl",
+  "intervalMs": 60000,
+  "size": 50,
+  "source": "HOME",
+  "showAvailable": true,
+  "printOnlyOnChange": false,
+  "location": {
+    "lat": 24.87965965270996,
+    "lng": 102.83322143554688,
+    "provinceCode": "530000",
+    "cityCode": "530100",
+    "districtCode": "530114"
+  },
+  "filters": {
+    "includeKeywords": [],
+    "excludeKeywords": [],
+    "minWageYuan": 0,
+    "maxDistanceKm": 0
+  },
+  "notify": {
+    "beep": true,
+    "pushplus": {
+      "enabled": true,
+      "token": "",
+      "topic": ""
+    }
+  }
+}
